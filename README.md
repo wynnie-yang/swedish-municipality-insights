@@ -16,6 +16,8 @@ Public-sector analysts and market researchers often need both a national overvie
 
 ## Demo
 
+[Try the live dashboard](https://01a257bd-2811-fdfb-71a3-988230d1b6b3.share.connect.posit.cloud/) to explore the map, compare municipalities, and download CSV data.
+
 Run the dashboard locally with the included SCB snapshot.
 
 ![Dashboard map showing Swedish municipalities and indicator filters](assets/dashboard.png)
