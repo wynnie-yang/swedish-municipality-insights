@@ -1,0 +1,37 @@
+:root { --ink: #142a31; --muted: #506970; --line: #dce5e7; }
+body { color: var(--ink); }
+.shell { max-width: 1440px; margin: auto; padding: 1.65rem 1rem 0; }
+.hero { background: #153540; color: #fff; padding: clamp(1.3rem, 3.2vw, 2.9rem); border-radius: 12px; display: flex; justify-content: space-between; align-items: end; gap: 1rem; margin-bottom: 1.35rem; }
+.hero h1 { font-size: clamp(1.9rem, 4vw, 3.15rem); font-weight: 720; letter-spacing: -.045em; margin: 0 0 .45rem; }
+.hero p { color: #cfebeb; margin: 0; font-size: clamp(.94rem, 1.6vw, 1.07rem); }
+.hero-source { padding-left: 1rem; border-left: 1px solid #5a8688; flex: 0 0 auto; font-size: .92rem; }
+.hero-source span { display: block; color: #cfebeb; margin-top: .2rem; }
+.bslib-sidebar-layout { border-color: var(--line); background: white; }
+.definition { margin-bottom: 1.15rem; padding: .8rem 1rem .85rem; background: #edf6f5; border: 1px solid #d6eae9; border-radius: 8px; }
+.definition h2, .view-title h2, .cases h2 { font-size: 1.15rem; font-weight: 700; margin-bottom: .35rem; }
+.definition p, .view-title p, .cases p { color: var(--muted); line-height: 1.5; margin-bottom: .65rem; }
+.details { display: flex; flex-wrap: wrap; gap: .3rem 1.15rem; font-size: .83rem; color: #3a5b63; }
+.details a { color: #086c66; }
+.view-title, .cases { padding-top: 1rem; }
+.cases article { max-width: 72ch; padding: 1rem 0; border-bottom: 1px solid var(--line); }
+.nav-tabs .nav-link { font-weight: 620; }
+.leaflet-container { background: #edf5f8; border: 1px solid var(--line); border-radius: 8px; }
+.fine, footer { font-size: .83rem; color: var(--muted); }
+footer { padding: .85rem .1rem; }
+.values { max-width: 800px; }
+@media (max-width: 700px) { .shell { padding: .75rem 0 0; } .hero { display: block; } .hero-source { margin-top: .8rem; } .nav-link { padding-inline: .55rem; } }
+
+@media (max-width: 700px) { #map { height: 420px !important; } }
+
+@media (max-width: 700px) {
+  .bslib-sidebar-layout.sidebar-collapsed > .collapse-toggle {
+    display: flex;
+    align-items: center;
+    gap: .35rem;
+    color: #086c66;
+  }
+  .bslib-sidebar-layout.sidebar-collapsed > .collapse-toggle::after {
+    content: "Filters";
+    font: 600 .85rem system-ui, sans-serif;
+  }
+}

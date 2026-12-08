@@ -1,0 +1,15 @@
+.DS_Store
+.env
+.env.*
+.venv/
+__pycache__/
+.pytest_cache/
+.Renviron
+.Rhistory
+.RData
+.Rproj.user/
+renv/library/
+renv/staging/
+renv/sandbox/
+rsconnect/
+manifest.json
